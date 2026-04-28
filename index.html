@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Image -->
+    <div class="bg-image"></div>
+
+    <!-- Rain Canvas -->
+    <canvas id="rainfall"></canvas>
+
+    <!-- Login/Register UI -->
+    <div class="login-page">
+        <div class="form">
+
+            <form class="register-form">
+                <h2>Register</h2>
+                <input type="text" placeholder="Full Name" required/>
+                <input type="text" placeholder="Username" required/>
+                <input type="email" placeholder="Email" required/>
+                <input type="password" placeholder="Password" required/>
+                <button class="btn">Create</button>
+                <p class="message">Already registered? <a href="#">Sign In</a></p>
+            </form>
+
+            <form class="login-form">
+                <h2>Login</h2>
+                <input type="text" placeholder="Username" required/>
+                <input type="password" placeholder="Password" required/>
+                <button class="btn">Sign in</button>
+                <p class="message">Not registered? <a href="#">Create an account</a></p>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
